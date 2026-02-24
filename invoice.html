@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Счёт {{ invoice_id }}</title>
+  <style>
+    body { font-family: 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif; padding: 40px; color: #333; }
+    h1 { font-size: 24px; border-bottom: 2px solid #333; padding-bottom: 8px; }
+    .meta { margin: 20px 0; }
+    .row { margin: 8px 0; }
+    .label { font-weight: bold; }
+    .amount { font-size: 20px; margin-top: 24px; }
+  </style>
+</head>
+<body>
+  <h1>Счёт {{ invoice_id }}</h1>
+  <div class="meta">
+    <div class="row"><span class="label">Клиент:</span> {{ customer_name }}</div>
+    <div class="row"><span class="label">Дата:</span> {{ date }}</div>
+    <div class="row"><span class="label">Описание:</span> {{ description }}</div>
+    <div class="row amount"><span class="label">Сумма:</span> {{ amount }} ₽</div>
+  </div>
+</body>
+</html>

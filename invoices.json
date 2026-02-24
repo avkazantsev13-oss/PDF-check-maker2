@@ -1,0 +1,16 @@
+[
+  {
+    "invoice_id": "JSON-001",
+    "customer_name": "ООО «Тест»",
+    "amount": "500.00",
+    "date": "2025-02-22",
+    "description": "Тестовый счёт из JSON"
+  },
+  {
+    "invoice_id": "JSON-002",
+    "customer_name": "Петров П.П.",
+    "amount": "1200.00",
+    "date": "2025-02-22",
+    "description": "Второй чек"
+  }
+]

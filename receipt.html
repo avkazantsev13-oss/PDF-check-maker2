@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Чек {{ invoice_id }}</title>
+  <style>
+    body { font-family: 'DejaVu Sans', Arial, sans-serif; padding: 30px; max-width: 400px; margin: 0 auto; }
+    .receipt { border: 1px solid #ccc; padding: 20px; }
+    .title { text-align: center; font-size: 18px; margin-bottom: 16px; }
+    .line { margin: 6px 0; }
+    .total { margin-top: 16px; font-size: 18px; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <div class="receipt">
+    <div class="title">Чек № {{ invoice_id }}</div>
+    <div class="line"><strong>Клиент:</strong> {{ customer_name }}</div>
+    <div class="line"><strong>Дата:</strong> {{ date }}</div>
+    <div class="line">{{ description }}</div>
+    <div class="line total">Итого: {{ amount }} ₽</div>
+  </div>
+</body>
+</html>
